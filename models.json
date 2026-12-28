@@ -69,6 +69,70 @@
      ]
     }
    ]
+  },
+  {
+   "id": "hussain",
+   "name": "حسين عبدالله",
+   "author": "niobures/RVC-Models (Hugging Face)",
+   "desc": "صوت يوتيوبر سعودي (لهجة خليجية)، كلام وحديث عادي، راجل. RVC v2 / 40k — نسخة توفير الطاقة 0.5 ثانية.",
+   "license": "غير محدد — للاستخدام الشخصي",
+   "sr": 40000,
+   "gender": "male",
+   "files": [
+    {
+     "name": "hussain_stream_b50_qdq.onnx",
+     "url": "https://raw.githubusercontent.com/abooda-elhelw/MicMask-Egyptian-Voices/main/hussain-b50.part0",
+     "sha256": "c8e9c4444d40cd6a50cf698b2d42e17f77a442b165342f67e83cd7cdb419e1b6",
+     "size": 38063463,
+     "parts": [
+      "https://raw.githubusercontent.com/abooda-elhelw/MicMask-Egyptian-Voices/main/hussain-b50.part0",
+      "https://raw.githubusercontent.com/abooda-elhelw/MicMask-Egyptian-Voices/main/hussain-b50.part1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ntts",
+   "name": "NTTS (إنجليزي)",
+   "author": "TheOriginalBox/NTTS-AI-Voice-RVC (Hugging Face)",
+   "desc": "صوت قناة No Text To Speech — إنجليزي أمريكي، راجل، تعليق تقني. RVC v1 / 40k — نسخة توفير الطاقة 0.5 ثانية.",
+   "license": "غير محدد — للاستخدام الشخصي",
+   "sr": 40000,
+   "gender": "male",
+   "files": [
+    {
+     "name": "ntts_stream_b50_qdq.onnx",
+     "url": "https://raw.githubusercontent.com/abooda-elhelw/MicMask-Egyptian-Voices/main/ntts-b50.part0",
+     "sha256": "4b9b543cd147dbe31325c15aef0b94b4e4a1f32e57f92e07d8c5ed98a764e36b",
+     "size": 37670248,
+     "parts": [
+      "https://raw.githubusercontent.com/abooda-elhelw/MicMask-Egyptian-Voices/main/ntts-b50.part0",
+      "https://raw.githubusercontent.com/abooda-elhelw/MicMask-Egyptian-Voices/main/ntts-b50.part1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "rivet",
+   "name": "Rivet (إنجليزي، ست)",
+   "author": "MAKHLWF/RVC (Hugging Face Space)",
+   "desc": "صوت ست إنجليزي من لعبة Fallout: New Vegas — هادي وواضح. RVC v2 / 32k — نسخة توفير الطاقة 0.5 ثانية.",
+   "license": "غير محدد — للاستخدام الشخصي",
+   "sr": 32000,
+   "gender": "female",
+   "files": [
+    {
+     "name": "rivet_stream_b50_qdq.onnx",
+     "url": "https://raw.githubusercontent.com/abooda-elhelw/MicMask-Egyptian-Voices/main/rivet-b50.part0",
+     "sha256": "45481f5c7f2496aa84529e1e7581e50dccf74a226a0c6e91b50cfc3a2387a73a",
+     "size": 40155806,
+     "parts": [
+      "https://raw.githubusercontent.com/abooda-elhelw/MicMask-Egyptian-Voices/main/rivet-b50.part0",
+      "https://raw.githubusercontent.com/abooda-elhelw/MicMask-Egyptian-Voices/main/rivet-b50.part1",
+      "https://raw.githubusercontent.com/abooda-elhelw/MicMask-Egyptian-Voices/main/rivet-b50.part2"
+     ]
+    }
+   ]
   }
  ]
 }
