@@ -3,15 +3,28 @@
  "base": [
   {
    "name": "hubert_dyn8.onnx",
-   "url": "https://www.modelscope.ai/models/Taocrypt/MicMask/resolve/master/base/hubert_dyn8.onnx",
+   "url": "https://raw.githubusercontent.com/abooda-elhelw/MicMask-Egyptian-Voices/main/hub.part0",
    "sha256": "a2e68d92b6f172c5bbffcae0c957c21e2edfd638f91bd1833ecdd6c176f65cd0",
-   "size": 123262434
+   "size": 123262434,
+   "parts": [
+    "https://raw.githubusercontent.com/abooda-elhelw/MicMask-Egyptian-Voices/main/hub.part0",
+    "https://raw.githubusercontent.com/abooda-elhelw/MicMask-Egyptian-Voices/main/hub.part1",
+    "https://raw.githubusercontent.com/abooda-elhelw/MicMask-Egyptian-Voices/main/hub.part2",
+    "https://raw.githubusercontent.com/abooda-elhelw/MicMask-Egyptian-Voices/main/hub.part3",
+    "https://raw.githubusercontent.com/abooda-elhelw/MicMask-Egyptian-Voices/main/hub.part4"
+   ]
   },
   {
    "name": "rmvpe_q8.onnx",
-   "url": "https://www.modelscope.ai/models/Taocrypt/MicMask/resolve/master/base/rmvpe_q8.onnx",
+   "url": "https://raw.githubusercontent.com/abooda-elhelw/MicMask-Egyptian-Voices/main/rmv.part0",
    "sha256": "ef3d4ffedb4da891b5535c055211d39918fd45839159191e7588c847bbb84129",
-   "size": 98579742
+   "size": 98579742,
+   "parts": [
+    "https://raw.githubusercontent.com/abooda-elhelw/MicMask-Egyptian-Voices/main/rmv.part0",
+    "https://raw.githubusercontent.com/abooda-elhelw/MicMask-Egyptian-Voices/main/rmv.part1",
+    "https://raw.githubusercontent.com/abooda-elhelw/MicMask-Egyptian-Voices/main/rmv.part2",
+    "https://raw.githubusercontent.com/abooda-elhelw/MicMask-Egyptian-Voices/main/rmv.part3"
+   ]
   }
  ],
  "models": [
