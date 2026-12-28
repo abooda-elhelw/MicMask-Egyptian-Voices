@@ -26,12 +26,12 @@
    "files": [
     {
      "name": "tarek-hassans_stream_b50_qdq.onnx",
-     "url": "https://raw.githubusercontent.com/abooda-elhelw/MicMask-Egyptian-Voices/main/tarek-hassans_stream_b50_qdq.onnx.part0",
+     "url": "https://raw.githubusercontent.com/abooda-elhelw/MicMask-Egyptian-Voices/main/tarek-b50.part0",
      "sha256": "d5c93ab3115f9661597bd37f3cb29864cf7bd2b879cd2914d0406dec04612c58",
      "size": 38063463,
      "parts": [
-      "https://raw.githubusercontent.com/abooda-elhelw/MicMask-Egyptian-Voices/main/tarek-hassans_stream_b50_qdq.onnx.part0",
-      "https://raw.githubusercontent.com/abooda-elhelw/MicMask-Egyptian-Voices/main/tarek-hassans_stream_b50_qdq.onnx.part1"
+      "https://raw.githubusercontent.com/abooda-elhelw/MicMask-Egyptian-Voices/main/tarek-b50.part0",
+      "https://raw.githubusercontent.com/abooda-elhelw/MicMask-Egyptian-Voices/main/tarek-b50.part1"
      ]
     }
    ]
@@ -47,12 +47,12 @@
    "files": [
     {
      "name": "Da7ee7_stream_b50_qdq.onnx",
-     "url": "https://raw.githubusercontent.com/abooda-elhelw/MicMask-Egyptian-Voices/main/Da7ee7_stream_b50_qdq.onnx.part0",
+     "url": "https://raw.githubusercontent.com/abooda-elhelw/MicMask-Egyptian-Voices/main/da7ee7-b50.part0",
      "sha256": "598b53de0c28251f43a5dabd2c24dd3fdf4ec581086e48ff7abbebf3201dbb29",
      "size": 38063463,
      "parts": [
-      "https://raw.githubusercontent.com/abooda-elhelw/MicMask-Egyptian-Voices/main/Da7ee7_stream_b50_qdq.onnx.part0",
-      "https://raw.githubusercontent.com/abooda-elhelw/MicMask-Egyptian-Voices/main/Da7ee7_stream_b50_qdq.onnx.part1"
+      "https://raw.githubusercontent.com/abooda-elhelw/MicMask-Egyptian-Voices/main/da7ee7-b50.part0",
+      "https://raw.githubusercontent.com/abooda-elhelw/MicMask-Egyptian-Voices/main/da7ee7-b50.part1"
      ]
     }
    ]
