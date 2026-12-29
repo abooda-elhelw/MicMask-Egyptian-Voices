@@ -281,6 +281,72 @@
      ]
     }
    ]
+  },
+  {
+   "id": "barry",
+   "name": "باري تيوب (يوتيوبر عربي)",
+   "author": "niobures/RVC-Models (Hugging Face)",
+   "desc": "صوت يوتيوبر عربي — كلام وحديث عادي، راجل. RVC v2 / 48k — نسخة توفير الطاقة.",
+   "license": "غير محدد — للاستخدام الشخصي",
+   "sr": 48000,
+   "gender": "male",
+   "files": [
+    {
+     "name": "barry_stream_b50_qdq.onnx",
+     "url": "https://raw.githubusercontent.com/abooda-elhelw/MicMask-Egyptian-Voices/main/barry-b50.part0",
+     "sha256": "f31537ea63d10de058daee6b01a272b8342706f4b5ce3cade96b8128b9958d57",
+     "size": 42779074,
+     "parts": [
+      "https://raw.githubusercontent.com/abooda-elhelw/MicMask-Egyptian-Voices/main/barry-b50.part0",
+      "https://raw.githubusercontent.com/abooda-elhelw/MicMask-Egyptian-Voices/main/barry-b50.part1",
+      "https://raw.githubusercontent.com/abooda-elhelw/MicMask-Egyptian-Voices/main/barry-b50.part2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "hnood",
+   "name": "هنودة (يوتيوبر عربية)",
+   "author": "niobures/RVC-Models (Hugging Face)",
+   "desc": "صوت يوتيوبر عربية — كلام وحديث عادي، ست. RVC v2 / 48k — نسخة توفير الطاقة.",
+   "license": "غير محدد — للاستخدام الشخصي",
+   "sr": 48000,
+   "gender": "female",
+   "files": [
+    {
+     "name": "hnood_stream_b50_qdq.onnx",
+     "url": "https://raw.githubusercontent.com/abooda-elhelw/MicMask-Egyptian-Voices/main/hnood-b50.part0",
+     "sha256": "c1bfbc63e5f690e3e70fa3c30218e1e7b0cebbf13f6b52d7b48a436641dac8f3",
+     "size": 42779074,
+     "parts": [
+      "https://raw.githubusercontent.com/abooda-elhelw/MicMask-Egyptian-Voices/main/hnood-b50.part0",
+      "https://raw.githubusercontent.com/abooda-elhelw/MicMask-Egyptian-Voices/main/hnood-b50.part1",
+      "https://raw.githubusercontent.com/abooda-elhelw/MicMask-Egyptian-Voices/main/hnood-b50.part2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tiki",
+   "name": "تيكي (يوتيوبر عربي)",
+   "author": "niobures/RVC-Models (Hugging Face)",
+   "desc": "صوت يوتيوبر عربي — كلام وحديث عادي، راجل. RVC v2 / 48k — نسخة توفير الطاقة.",
+   "license": "غير محدد — للاستخدام الشخصي",
+   "sr": 48000,
+   "gender": "male",
+   "files": [
+    {
+     "name": "tiki_stream_b50_qdq.onnx",
+     "url": "https://raw.githubusercontent.com/abooda-elhelw/MicMask-Egyptian-Voices/main/tiki-b50.part0",
+     "sha256": "8420cb9c44a59b4883d1baa8c90efbbc571524e4726d2996e97fe5cece72b28f",
+     "size": 42779074,
+     "parts": [
+      "https://raw.githubusercontent.com/abooda-elhelw/MicMask-Egyptian-Voices/main/tiki-b50.part0",
+      "https://raw.githubusercontent.com/abooda-elhelw/MicMask-Egyptian-Voices/main/tiki-b50.part1",
+      "https://raw.githubusercontent.com/abooda-elhelw/MicMask-Egyptian-Voices/main/tiki-b50.part2"
+     ]
+    }
+   ]
   }
  ]
 }
