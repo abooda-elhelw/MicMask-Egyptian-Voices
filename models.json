@@ -133,6 +133,91 @@
      ]
     }
    ]
+  },
+  {
+   "id": "fayrouz",
+   "name": "فيروز",
+   "author": "seema4786/arabic-rvc-models (Hugging Face)",
+   "desc": "صوت فيروز — لبنانية، غنا كلاسيكي (موديل غنا مش كلام). RVC v2 / 40k — نسخة توفير الطاقة. معاه فهرس منفصل.",
+   "license": "غير محدد — للاستخدام الشخصي",
+   "sr": 40000,
+   "gender": "female",
+   "files": [
+    {
+     "name": "fayrouz_stream_b50_qdq.onnx",
+     "url": "https://raw.githubusercontent.com/abooda-elhelw/MicMask-Egyptian-Voices/main/fayrouz-b50.part0",
+     "sha256": "7cb454ab6c002f66b35fa43c660b045cccd2db9b6956d3acb4c7f19261c784cd",
+     "size": 38063463,
+     "parts": [
+      "https://raw.githubusercontent.com/abooda-elhelw/MicMask-Egyptian-Voices/main/fayrouz-b50.part0",
+      "https://raw.githubusercontent.com/abooda-elhelw/MicMask-Egyptian-Voices/main/fayrouz-b50.part1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nancy",
+   "name": "نانسي عجرم",
+   "author": "seema4786/arabic-rvc-models (Hugging Face)",
+   "desc": "صوت نانسي عجرم — لبنانية، غنا (موديل غنا). RVC v2 / 40k — نسخة توفير الطاقة. معاه فهرس في المستودع الأصلي.",
+   "license": "غير محدد — للاستخدام الشخصي",
+   "sr": 40000,
+   "gender": "female",
+   "files": [
+    {
+     "name": "nancy_stream_b50_qdq.onnx",
+     "url": "https://raw.githubusercontent.com/abooda-elhelw/MicMask-Egyptian-Voices/main/nancy-b50.part0",
+     "sha256": "f5affeef7244454fb445045a61c7af1cf5dfde6cb8749aab4a3e2659480fa816",
+     "size": 38063463,
+     "parts": [
+      "https://raw.githubusercontent.com/abooda-elhelw/MicMask-Egyptian-Voices/main/nancy-b50.part0",
+      "https://raw.githubusercontent.com/abooda-elhelw/MicMask-Egyptian-Voices/main/nancy-b50.part1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "henedy",
+   "name": "محمد هنيدي",
+   "author": "MAKHLWF/RVC (Hugging Face Space)",
+   "desc": "صوت الممثل محمد هنيدي — مصري، كوميديا وكلام. RVC v2 / 48k — نسخة توفير الطاقة.",
+   "license": "غير محدد — للاستخدام الشخصي",
+   "sr": 48000,
+   "gender": "male",
+   "files": [
+    {
+     "name": "henedy_stream_b50_qdq.onnx",
+     "url": "https://raw.githubusercontent.com/abooda-elhelw/MicMask-Egyptian-Voices/main/henedy-b50.part0",
+     "sha256": "82708f43fbbeb029573ef78f74dfdc785024ca0fd9a5130a89a875c32cdc4322",
+     "size": 42779074,
+     "parts": [
+      "https://raw.githubusercontent.com/abooda-elhelw/MicMask-Egyptian-Voices/main/henedy-b50.part0",
+      "https://raw.githubusercontent.com/abooda-elhelw/MicMask-Egyptian-Voices/main/henedy-b50.part1",
+      "https://raw.githubusercontent.com/abooda-elhelw/MicMask-Egyptian-Voices/main/henedy-b50.part2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "amrdiab",
+   "name": "عمرو دياب",
+   "author": "binant/AmrDiab (Hugging Face)",
+   "desc": "صوت عمرو دياب — مصري، غنا (موديل غنا). RVC v2 / 40k — نسخة توفير الطاقة. معاه فهرس model.index في المصدر.",
+   "license": "غير محدد — للاستخدام الشخصي",
+   "sr": 40000,
+   "gender": "male",
+   "files": [
+    {
+     "name": "amrdiab_stream_b50_qdq.onnx",
+     "url": "https://raw.githubusercontent.com/abooda-elhelw/MicMask-Egyptian-Voices/main/amrdiab-b50.part0",
+     "sha256": "2c70b689ca3ca37bb54294f149050e307c9a084d14dc458f615bf3f2bcae5b87",
+     "size": 38063463,
+     "parts": [
+      "https://raw.githubusercontent.com/abooda-elhelw/MicMask-Egyptian-Voices/main/amrdiab-b50.part0",
+      "https://raw.githubusercontent.com/abooda-elhelw/MicMask-Egyptian-Voices/main/amrdiab-b50.part1"
+     ]
+    }
+   ]
   }
  ]
 }
