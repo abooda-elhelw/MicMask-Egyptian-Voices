@@ -26,7 +26,6 @@ or external host is required.
 | `fayrouz` | فيروز | Lebanese, female, singing | 40k | seema4786/arabic-rvc-models |
 | `nancy` | نانسي عجرم | Lebanese, female, singing | 40k | seema4786/arabic-rvc-models |
 | `barry` | باري تيوب | Arabic YouTuber, male, speech | 48k | niobures/RVC-Models (zip) |
-| `hnood` | هنودة | Arabic YouTuber, female, speech | 48k | niobures/RVC-Models (zip) |
 | `tiki` | تيكي | Arabic YouTuber, male, speech | 48k | niobures/RVC-Models (zip) |
 | `nar` | نار | Arabic YouTuber, male, speech | 40k | niobures/RVC-Models (zip) |
 
