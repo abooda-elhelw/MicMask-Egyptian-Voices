@@ -17,20 +17,18 @@ or external host is required.
 | id | name | language / type | sr | source |
 |---|---|---|---|---|
 | `tarek-hassans` | طارق حسن | Egyptian, male, broadcast speech | 40k | tarekhassan/TarekhassanEG (CC-BY-NC-4.0) |
+| `Sheikh-Refaat` | الشيخ محمد رفعت | Egyptian, male, Quran recitation | 40k | elgohary47/Sheikh-Refaat-RVC-v1 |
 | `Da7ee7` | الدحيح | Egyptian, male, talk | 40k | MAKHLWF/RVC (HF Space) |
 | `henedy` | محمد هنيدي | Egyptian, male, actor/comedy | 48k | MAKHLWF/RVC (HF Space) |
 | `amrdiab` | عمرو دياب | Egyptian, male, singing | 40k | binant/AmrDiab |
 | `hussain` | حسين عبدالله | Gulf (Saudi), male, speech | 40k | niobures/RVC-Models |
 | `hafeez` | حفيظ الدراجي | Iraqi, male, singing | 40k | MAKHLWF/RVC (HF Space) |
-| `balqis` | بلقيس | Yemeni/Gulf, female, singing | 40k | niobures/RVC-Models |
 | `fayrouz` | فيروز | Lebanese, female, singing | 40k | seema4786/arabic-rvc-models |
 | `nancy` | نانسي عجرم | Lebanese, female, singing | 40k | seema4786/arabic-rvc-models |
 | `barry` | باري تيوب | Arabic YouTuber, male, speech | 48k | niobures/RVC-Models (zip) |
 | `hnood` | هنودة | Arabic YouTuber, female, speech | 48k | niobures/RVC-Models (zip) |
 | `tiki` | تيكي | Arabic YouTuber, male, speech | 48k | niobures/RVC-Models (zip) |
 | `nar` | نار | Arabic YouTuber, male, speech | 40k | niobures/RVC-Models (zip) |
-| `ntts` | NTTS | English (US), male, commentary | 40k (v1) | TheOriginalBox/NTTS-AI-Voice-RVC |
-| `rivet` | Rivet | English, female, calm | **32k** (lightest) | MAKHLWF/RVC (HF Space) |
 
 All voices ship the **power-save tier only** (`<id>_stream_b50_qdq.onnx`, 0.5 s blocks) — the lightest variant, chosen
 because the target phone (Snapdragon 865) cannot hold realtime at 40k/0.3 s. Models are community-made; most carry no
