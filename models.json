@@ -219,27 +219,6 @@
    ]
   },
   {
-   "id": "balqis",
-   "name": "بلقيس",
-   "author": "niobures/RVC-Models (Hugging Face)",
-   "desc": "صوت بلقيس — يمنية/خليجية، غنا (موديل غنا). RVC v2 / 40k — نسخة توفير الطاقة. معاه فهرس في المصدر.",
-   "license": "غير محدد — للاستخدام الشخصي",
-   "sr": 40000,
-   "gender": "female",
-   "files": [
-    {
-     "name": "balqis_stream_b50_qdq.onnx",
-     "url": "https://raw.githubusercontent.com/abooda-elhelw/MicMask-Egyptian-Voices/main/balqis-b50.part0",
-     "sha256": "e4f6d02f80d9fc1531ea43b7a4942be2c15ab0700e2049c220d6674373efd20d",
-     "size": 38063463,
-     "parts": [
-      "https://raw.githubusercontent.com/abooda-elhelw/MicMask-Egyptian-Voices/main/balqis-b50.part0",
-      "https://raw.githubusercontent.com/abooda-elhelw/MicMask-Egyptian-Voices/main/balqis-b50.part1"
-     ]
-    }
-   ]
-  },
-  {
    "id": "barry",
    "name": "باري تيوب (يوتيوبر عربي)",
    "author": "niobures/RVC-Models (Hugging Face)",
