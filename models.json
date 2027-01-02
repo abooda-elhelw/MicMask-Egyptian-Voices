@@ -282,6 +282,27 @@
      ]
     }
    ]
+  },
+  {
+   "id": "Abdelwahab",
+   "name": "Abdelwahab",
+   "author": "Abooda Elhelw — RVC v2 40k، تدريب خاص (200 epoch)",
+   "desc": "صوت عبدالوهاب — مصري، كلام طبيعي. RVC v2 / 40k / f0=1، متحوّل لصيغة ميك ماسك (نسخة توفير الطاقة 0.5 ثانية).",
+   "license": "unset — personal use",
+   "sr": 40000,
+   "gender": "male",
+   "files": [
+    {
+     "name": "Abdelwahab_stream_b50_qdq.onnx",
+     "url": "https://raw.githubusercontent.com/abooda-elhelw/MicMask-Egyptian-Voices/main/Abdelwahab-b50.part0",
+     "sha256": "c141d22bb638526dd34db41c406935500ba7cb80f472bbd6d0008039d177dc0b",
+     "size": 38059389,
+     "parts": [
+      "https://raw.githubusercontent.com/abooda-elhelw/MicMask-Egyptian-Voices/main/Abdelwahab-b50.part0",
+      "https://raw.githubusercontent.com/abooda-elhelw/MicMask-Egyptian-Voices/main/Abdelwahab-b50.part1"
+     ]
+    }
+   ]
   }
  ]
 }
